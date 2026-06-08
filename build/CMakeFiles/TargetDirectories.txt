@@ -1,0 +1,3 @@
+/Users/mutahirshahzad/social/build/CMakeFiles/SocialNetwork.dir
+/Users/mutahirshahzad/social/build/CMakeFiles/edit_cache.dir
+/Users/mutahirshahzad/social/build/CMakeFiles/rebuild_cache.dir

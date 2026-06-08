@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/main.cpp.o -c /Users/mutahirshahzad/social/src/main.cpp",
+  "file": "/Users/mutahirshahzad/social/src/main.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/SocialNetworkApp.cpp.o -c /Users/mutahirshahzad/social/src/SocialNetworkApp.cpp",
+  "file": "/Users/mutahirshahzad/social/src/SocialNetworkApp.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/SocialNetworkApp.cpp.o"
+},
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/User.cpp.o -c /Users/mutahirshahzad/social/src/User.cpp",
+  "file": "/Users/mutahirshahzad/social/src/User.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/User.cpp.o"
+},
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/Page.cpp.o -c /Users/mutahirshahzad/social/src/Page.cpp",
+  "file": "/Users/mutahirshahzad/social/src/Page.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/Page.cpp.o"
+},
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/Post.cpp.o -c /Users/mutahirshahzad/social/src/Post.cpp",
+  "file": "/Users/mutahirshahzad/social/src/Post.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/Post.cpp.o"
+},
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/Activity.cpp.o -c /Users/mutahirshahzad/social/src/Activity.cpp",
+  "file": "/Users/mutahirshahzad/social/src/Activity.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/Activity.cpp.o"
+},
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/Comment.cpp.o -c /Users/mutahirshahzad/social/src/Comment.cpp",
+  "file": "/Users/mutahirshahzad/social/src/Comment.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/Comment.cpp.o"
+},
+{
+  "directory": "/Users/mutahirshahzad/social/build",
+  "command": "/usr/bin/clang++  -I/Users/mutahirshahzad/social/include -I/opt/homebrew/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/SocialNetwork.dir/src/Memory.cpp.o -c /Users/mutahirshahzad/social/src/Memory.cpp",
+  "file": "/Users/mutahirshahzad/social/src/Memory.cpp",
+  "output": "CMakeFiles/SocialNetwork.dir/src/Memory.cpp.o"
+}
+]
